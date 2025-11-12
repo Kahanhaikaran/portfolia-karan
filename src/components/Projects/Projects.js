@@ -24,9 +24,8 @@ function Projects() {
               imgPath={Ai}
               isBlog={false}
               title="Ai Summarizer"
-              ghLink="https://github.com/nitin-pandita/Ai-Summarizer.git"
+              ghLink=""
               description="Ai summarizer is a website where you can summarize the article or blog. You can also get the summary of the article or blog in the form of a summary."
-              demoLink="https://articles-ai-summarizer.netlify.app/"
             />
           </Col>
           <Col md={4} className="project-card">
